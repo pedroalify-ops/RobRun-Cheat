@@ -1,0 +1,15 @@
+LIBRARY ntoskrnl.exe
+EXPORTS
+RtlInitUnicodeString
+IofCompleteRequest
+IoCreateDevice
+IoCreateSymbolicLink
+IoDeleteDevice
+IoDeleteSymbolicLink
+IoGetCurrentProcess
+PsGetCurrentProcess
+ObfDereferenceObject
+ObDereferenceObject
+PsLookupProcessByProcessId
+PsGetProcessPeb
+MmCopyVirtualMemory
